@@ -1,0 +1,33 @@
+/* ASTRA SURVEYOR — style.css: the page around the canvas. One job only. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02040a;
+  color: #dfe8f5;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  gap: 10px;
+}
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  background: #04060f;
+  border: 1px solid #22304a;
+  border-radius: 8px;
+  image-rendering: auto;
+}
+#help {
+  font-size: 13px;
+  color: #8a94a8;
+  text-align: center;
+  max-width: 1280px;
+}
+#help b { color: #ffd94a; }
+body.shot #help { display: none; }
+body.shot #wrap { padding: 0; }
+body.shot #game { width: 1280px; border: none; border-radius: 0; }
